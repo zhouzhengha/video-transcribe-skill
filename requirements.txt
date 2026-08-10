@@ -1,0 +1,12 @@
+# 核心依赖
+openai-whisper
+python-docx
+zhconv
+requests
+
+# 可选：HuggingFace 标点恢复模型（默认走规则式，无需安装）
+# transformers
+# torch
+
+# 可选：Apple Silicon GPU 加速（替换 openai-whisper 使用）
+# mlx-whisper

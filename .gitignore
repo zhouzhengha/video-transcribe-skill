@@ -1,0 +1,21 @@
+# 临时音频与中间产物
+tmp/
+transcript.json
+*.m4a
+*.mp3
+*.wav
+
+# 生成结果（含个人视频内容，不入库）
+output/
+
+# 环境变量与凭证
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store
